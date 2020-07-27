@@ -6,7 +6,7 @@ _There are still some cases where Incognito_RCM is useful, but it is a brute-for
 
 In your Atmosphere installation on your SD card, copy the file **exosphere.ini** from `SD:/atmosphere/config_templates` to the root of your SD card.
 
-Open the file in your preferred text editor and amend the values for **blank_prodinfo_emummc** and **blank_prodinfo_sysmms** from `0` to `1`.
+Open the file in your preferred text editor and amend the values for **blank_prodinfo_emummc** and **blank_prodinfo_sysmmc** from `0` to `1`.
 
 The final section in the file should look like this;
 
