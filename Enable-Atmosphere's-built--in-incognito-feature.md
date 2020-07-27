@@ -10,7 +10,8 @@ Open the file in your preferred text editor and amend the values for **blank_pro
 
 The final section in the file should look like this;
 
-```[exosphere]
+```
+[exosphere]
 debugmode=1
 debugmode_user=0
 disable_user_exception_handlers=0
