@@ -4,6 +4,8 @@ Here is the best way to set-up Atmosphere from scratch - you can then boot using
 - Extract "bootloader" folder to SD card
 - Inject Hekate bin payload
 
+> If you have not yet made a NAND backup, [follow this guide first](https://github.com/Scandal-UK/Incognito_RCM/wiki/Backup-the-NAND)!
+
 **Create emuMMC partition:**
 - In Hekate, select "Tools"
 - Select `Archive bit * AutoRCM * Touch Tuning`
